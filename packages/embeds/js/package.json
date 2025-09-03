@@ -12,8 +12,8 @@
   },
   "scripts": {
     "typecheck": "tsc --noEmit",
-    "dev": "tsup --watch",
-    "build": "tsup"
+    "dev": "node init && tsup --watch",
+    "build": "node init && tsup"
   },
   "devDependencies": {
     "@ai-sdk/ui-utils": "1.2.11",
